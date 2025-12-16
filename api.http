@@ -1,0 +1,12 @@
+POST http://localhost:8000/create_user
+Content-Type: application/json
+
+{
+    "age" : 45, 
+    "role" : "admin",       
+    "name" : "admin-4", 
+    "email" : "admin-4@example.com" 
+}
+
+###
+GET http://localhost:8000/filter_users?role=user
