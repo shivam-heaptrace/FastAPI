@@ -1,0 +1,24 @@
+GET http://localhost:8000/books
+
+###
+DELETE http://localhost:8000/books?id=1
+
+###
+PUT http://localhost:8000/books?id=3
+Content-Type : application/json
+
+{
+    "title" : "book 3",
+    "author" : "author 3",
+    "price" : 300
+}
+
+###
+POST http://localhost:8000/books/
+Content-Type : application/json
+
+{
+    "title" : "book 6",
+    "author" : "author 6",
+    "price" : 600
+}
