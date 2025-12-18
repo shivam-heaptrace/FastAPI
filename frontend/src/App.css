@@ -1,0 +1,85 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Courier New", Courier, monospace;
+}
+
+body {
+  background-color: wheat;
+}
+
+.parent {
+  gap: 25px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.list-parent {
+  width: 210px;
+  padding: 50px;
+  color: white;
+  margin: 50px;
+  border-radius: 10px;
+  background-color: black;
+  box-shadow: 4px 4px 3px black;
+  animation: animate 1s ease 0s infinite alternate none;
+}
+
+.list-parent:hover {
+  cursor: pointer;
+  color: black;
+  background-color: white;
+}
+
+@keyframes animate {
+  from {
+    transform: translateY(5px);
+  }
+  to {
+    transform: translateY(-5px);
+  }
+}
+
+.list {
+  text-align: center;
+  list-style-type: none;
+}
+
+.no-books {
+  color: red;
+}
+
+.loader {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin: 100px auto;
+  border: 10px solid #ccc;
+  border-top: 10px solid black;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+button {
+  padding: 15px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  color: white;
+  border-radius: 10px;
+  box-shadow: 4px 4px 6px black;
+  background-color: black;
+}
+
+button:active {
+  transform: translate(3px, 5px);
+}
